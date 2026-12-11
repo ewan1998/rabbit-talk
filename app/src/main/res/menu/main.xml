@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/m_name" android:title="내 이름 바꾸기" />
+    <item android:id="@+id/m_notify" android:title="새 메시지 알림" android:checkable="true" />
+    <item android:id="@+id/m_battery" android:title="배터리 최적화 해제 (알림 끊김 방지)" />
+</menu>
