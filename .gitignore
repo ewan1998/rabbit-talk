@@ -1,0 +1,11 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+.DS_Store
+captures/
+.cxx/
+# Firebase 설정 파일은 GitHub Secrets로 넣으므로 저장소에 올리지 않음
+app/google-services.json
