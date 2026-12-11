@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 안드로이드 15 이상: 화면이 상태바·하단 버튼 밑까지 깔리지 않도록 (입력창 가림 방지) -->
+    <style name="Theme.RabbitTalk" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/pink</item>
+        <item name="colorPrimaryVariant">@color/pink_dark</item>
+        <item name="colorSecondary">@color/pink</item>
+        <item name="android:statusBarColor">@color/pink_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
